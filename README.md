@@ -7,6 +7,7 @@ Gosto de entender como as coisas funcionam, investigar problemas, ler documenta�
 - 📍 Brasil
 - 📧 [juliaexterkoetter@gmail.com](mailto:juliaexterkoetter@gmail.com)
 - 🐙 [GitHub](https://github.com/juliaexterkoetter)
+- 💼 [LinkedIn](https://www.linkedin.com/in/juliaexterkoetter/)
 
 ## Experiência e conhecimentos
 
@@ -24,7 +25,7 @@ Servidor MCP que permite que clientes MCP e agentes de IA interajam com projetos
 
 Possui políticas de segurança para limitar operações e proteger ações destrutivas, incluindo modos de operação com diferentes níveis de permissão.
 
-### VMForge
+### [VMForge](https://github.com/juliaexterkoetter/VMForge)
 
 Ferramenta de linha de comando em Python para automatizar tarefas de criação e preparação de máquinas virtuais no VirtualBox.
 
@@ -63,6 +64,7 @@ I enjoy understanding how things work, investigating problems, reading technical
 - 📍 Brazil
 - 📧 [juliaexterkoetter@gmail.com](mailto:juliaexterkoetter@gmail.com)
 - 🐙 [GitHub](https://github.com/juliaexterkoetter)
+- 💼 [LinkedIn](https://www.linkedin.com/in/juliaexterkoetter/)
 
 ## Experience and skills
 
@@ -80,7 +82,7 @@ An MCP server that enables MCP clients and AI agents to interact with REAPER pro
 
 It includes security policies with different permission levels to restrict operations and protect destructive actions.
 
-### VMForge
+### [VMForge](https://github.com/juliaexterkoetter/VMForge)
 
 A Python command-line tool that automates the creation and preparation of VirtualBox virtual machines.
 
@@ -119,6 +121,7 @@ Me gusta entender cómo funcionan las cosas, investigar problemas, leer document
 - 📍 Brasil
 - 📧 [juliaexterkoetter@gmail.com](mailto:juliaexterkoetter@gmail.com)
 - 🐙 [GitHub](https://github.com/juliaexterkoetter)
+- 💼 [LinkedIn](https://www.linkedin.com/in/juliaexterkoetter/)
 
 ## Experiencia y conocimientos
 
@@ -136,7 +139,7 @@ Servidor MCP que permite a clientes MCP y agentes de IA interactuar con proyecto
 
 Incluye políticas de seguridad con diferentes niveles de permisos para limitar operaciones y proteger las acciones destructivas.
 
-### VMForge
+### [VMForge](https://github.com/juliaexterkoetter/VMForge)
 
 Herramienta de línea de comandos en Python para automatizar la creación y preparación de máquinas virtuales en VirtualBox.
 
